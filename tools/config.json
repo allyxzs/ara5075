@@ -1,0 +1,33 @@
+{
+ "n": 5075,
+ "name": "Illustrated Fanzines Planner",
+ "function": "Local illustrated fanzines planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff6e6e",
+ "layout": "atelier",
+ "port": 50750,
+ "defaults": [
+  30.0,
+  7.5,
+  1.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  13.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned fanzine issues",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 20 h56 v80 H32 Z M32 20 l-10 10 v70 h10 M44 44 h32 M44 60 h32 M44 76 h20\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M88 20 l14 14\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
